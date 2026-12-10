@@ -1,0 +1,81 @@
+{
+  "meta": {
+    "title": "Avatara – Jemand vor Ort in Kärnten",
+    "description": "Lass etwas in einer anderen Stadt in Kärnten live zeigen, prüfen oder ausmessen."
+  },
+  "hero": {
+    "badge": "Early access",
+    "headline": "Dein Mensch vor Ort in Kärnten.",
+    "subline": "Jemand fährt hin und zeigt dir live, was du aus der Ferne wissen möchtest.",
+    "cta": "Anfrage stellen"
+  },
+  "steps": [
+    {
+      "title": "Du beschreibst",
+      "text": "Erzähl uns, was du vor Ort sehen, fragen oder messen lassen möchtest."
+    },
+    {
+      "title": "Wir finden jemanden",
+      "text": "Ein Avatar in der Nähe übernimmt die Anfrage passend zu Ort, Sprache und Verfügbarkeit."
+    },
+    {
+      "title": "Du leitest live an",
+      "text": "Per Video sagst du, wohin die Kamera gehen soll. Du erhältst Antworten und Aufnahmen."
+    }
+  ],
+  "examples": [
+    {
+      "title": "Wohnung ansehen",
+      "text": "Lass dir Räume, Ausblick oder Details zeigen, bevor du hinfährst."
+    },
+    {
+      "title": "Gebrauchtgegenstand",
+      "text": "Sieh dir Zustand, Gebrauchsspuren und wichtige Details live an."
+    },
+    {
+      "title": "Geschäft oder Produkt",
+      "text": "Bitte jemanden, vor Ort etwas zu zeigen oder eine Frage zu stellen."
+    },
+    {
+      "title": "Unbekannter Ort",
+      "text": "Verschaffe dir einen Eindruck von einem Ort, den du selbst gerade nicht besuchen kannst."
+    }
+  ],
+  "price": {
+    "label": "Preisorientierung",
+    "value": "ab 25 €",
+    "note": "Unverbindlicher Richtwert für den Test, kein festes Angebot und keine Zahlung auf dieser Website."
+  },
+  "rules": {
+    "title": "Klar und fair",
+    "items": [
+      "Der Avatar zeigt, fragt und misst – er kauft, holt, übergibt, versendet oder unterschreibt nichts.",
+      "Aufnahmen nur mit Zustimmung des Eigentümers; keine heimlichen Aufnahmen und keine erkennbaren unbeteiligten Personen.",
+      "Der Avatar kann jede Anfrage ohne Nachteile ablehnen.",
+      "Avatara ersetzt eine Anfahrt, ist aber keine zertifizierte Prüfung oder fachliche Begutachtung."
+    ]
+  },
+  "form": {
+    "title": "Was möchtest du vor Ort erledigen lassen?",
+    "note": "Beschreibe deine Anfrage. Das Formular ist eine unverbindliche Interessenbekundung."
+  },
+  "faq": [
+    {
+      "q": "Ist Avatara schon verfügbar?",
+      "a": "Wir testen gerade die Nachfrage in Kärnten. Mit deiner Anfrage hilfst du uns, den Bedarf zu verstehen."
+    },
+    {
+      "q": "Muss ich im Voraus bezahlen?",
+      "a": "Nein. Während dieses Tests gibt es keine Zahlung über diese Website."
+    },
+    {
+      "q": "Kann der Avatar etwas für mich kaufen oder abholen?",
+      "a": "Nein. In der Testphase zeigt, fragt und misst der Avatar nur."
+    }
+  ],
+  "footer": {
+    "contact": "Kontakt",
+    "privacy": "Datenschutz",
+    "imprint": "Impressum (folgt)"
+  }
+}

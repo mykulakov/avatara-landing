@@ -1,0 +1,81 @@
+{
+  "meta": {
+    "title": "Avatara – Nekdo na lokaciji na Koroškem",
+    "description": "Prosi nekoga v drugem koroškem kraju, naj ti v živo nekaj pokaže, preveri ali izmeri."
+  },
+  "hero": {
+    "badge": "Zgodnji dostop",
+    "headline": "Tvoja oseba na lokaciji na Koroškem.",
+    "subline": "Nekdo gre tja in ti v živo pokaže, kar želiš izvedeti na daljavo.",
+    "cta": "Pošlji povpraševanje"
+  },
+  "steps": [
+    {
+      "title": "Opišeš željo",
+      "text": "Povej, kaj želiš, da nekdo na lokaciji pokaže, vpraša ali izmeri."
+    },
+    {
+      "title": "Poiščemo osebo",
+      "text": "Avatar v bližini prevzame povpraševanje glede na kraj, jezik in razpoložljivost."
+    },
+    {
+      "title": "Usmerjaš v živo",
+      "text": "Med videoklicem poveš, kam naj usmeri kamero. Prejmeš odgovore in posnetke."
+    }
+  ],
+  "examples": [
+    {
+      "title": "Ogled stanovanja",
+      "text": "Pred potjo si oglej prostore, razgled ali določene podrobnosti."
+    },
+    {
+      "title": "Rabljeni predmet",
+      "text": "V živo preveri stanje, znake uporabe in pomembne podrobnosti."
+    },
+    {
+      "title": "Trgovina ali izdelek",
+      "text": "Prosi nekoga, naj ti nekaj pokaže ali na kraju samem zastavi vprašanje."
+    },
+    {
+      "title": "Neznan kraj",
+      "text": "Ustvari si vtis o kraju, ki ga trenutno ne moreš obiskati."
+    }
+  ],
+  "price": {
+    "label": "Okvirna cena",
+    "value": "od 25 €",
+    "note": "Nezavezujoča orientacija za test, ne fiksna ponudba. Na tej spletni strani ni plačila."
+  },
+  "rules": {
+    "title": "Jasno in pošteno",
+    "items": [
+      "Avatar pokaže, vpraša in izmeri – ničesar ne kupuje, prevzema, izroča, pošilja ali podpisuje.",
+      "Snemanje je dovoljeno le s soglasjem lastnika; brez skritega snemanja in prepoznavnih mimoidočih.",
+      "Avatar lahko vsako povpraševanje zavrne brez posledic.",
+      "Avatara lahko nadomesti pot, ni pa certificiran pregled ali strokovna ocena."
+    ]
+  },
+  "form": {
+    "title": "Kaj želiš urediti na lokaciji?",
+    "note": "Opiši svoje povpraševanje. Obrazec je nezavezujoč izraz zanimanja."
+  },
+  "faq": [
+    {
+      "q": "Ali je Avatara že na voljo?",
+      "a": "Trenutno preverjamo povpraševanje na Koroškem. Tvoje povpraševanje nam pomaga razumeti potrebe."
+    },
+    {
+      "q": "Ali moram plačati vnaprej?",
+      "a": "Ne. Med testiranjem plačila prek te spletne strani niso mogoča."
+    },
+    {
+      "q": "Ali lahko Avatar nekaj kupi ali prevzame zame?",
+      "a": "Ne. Med testiranjem Avatar samo kaže, sprašuje in meri."
+    }
+  ],
+  "footer": {
+    "contact": "Kontakt",
+    "privacy": "Zasebnost",
+    "imprint": "Pravno obvestilo (kmalu)"
+  }
+}

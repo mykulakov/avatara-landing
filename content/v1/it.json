@@ -1,0 +1,81 @@
+{
+  "meta": {
+    "title": "Avatara – Qualcuno sul posto in Carinzia",
+    "description": "Chiedi a qualcuno in un'altra città della Carinzia di mostrarti, verificare o misurare qualcosa in diretta."
+  },
+  "hero": {
+    "badge": "Accesso anticipato",
+    "headline": "Una persona sul posto in Carinzia.",
+    "subline": "Qualcuno raggiunge il luogo e ti mostra in diretta ciò che vuoi sapere a distanza.",
+    "cta": "Invia una richiesta"
+  },
+  "steps": [
+    {
+      "title": "Descrivi la richiesta",
+      "text": "Spiegaci che cosa vuoi far vedere, chiedere o misurare sul posto."
+    },
+    {
+      "title": "Troviamo una persona",
+      "text": "Un Avatar nelle vicinanze valuta la richiesta in base a luogo, lingua e disponibilità."
+    },
+    {
+      "title": "Guidi tutto in diretta",
+      "text": "Durante una videochiamata indichi dove puntare la videocamera. Ricevi risposte e immagini."
+    }
+  ],
+  "examples": [
+    {
+      "title": "Visitare un appartamento",
+      "text": "Guarda stanze, vista e dettagli prima di partire."
+    },
+    {
+      "title": "Articolo usato",
+      "text": "Controlla in diretta condizioni, segni d'usura e dettagli importanti."
+    },
+    {
+      "title": "Negozio o prodotto",
+      "text": "Chiedi a qualcuno di mostrarti qualcosa o fare una domanda di persona."
+    },
+    {
+      "title": "Luogo sconosciuto",
+      "text": "Fatti un'idea di un posto che al momento non puoi visitare."
+    }
+  ],
+  "price": {
+    "label": "Indicazione di prezzo",
+    "value": "da 25 €",
+    "note": "Indicazione non vincolante per il test, non un'offerta fissa. Nessun pagamento su questo sito."
+  },
+  "rules": {
+    "title": "Chiaro e corretto",
+    "items": [
+      "L'Avatar mostra, chiede e misura: non compra, ritira, consegna, spedisce o firma nulla.",
+      "Riprese solo con il consenso del proprietario; niente riprese nascoste o persone estranee riconoscibili.",
+      "L'Avatar può rifiutare qualsiasi richiesta senza penalità.",
+      "Avatara può sostituire uno spostamento, ma non è un'ispezione certificata né una perizia professionale."
+    ]
+  },
+  "form": {
+    "title": "Che cosa vorresti far fare sul posto?",
+    "note": "Descrivi la tua richiesta. Il modulo serve solo a manifestare interesse, senza impegno."
+  },
+  "faq": [
+    {
+      "q": "Avatara è già disponibile?",
+      "a": "Stiamo testando la domanda in Carinzia. La tua richiesta ci aiuta a capire le esigenze."
+    },
+    {
+      "q": "Devo pagare in anticipo?",
+      "a": "No. Durante il test non sono previsti pagamenti tramite questo sito."
+    },
+    {
+      "q": "L'Avatar può comprare o ritirare qualcosa per me?",
+      "a": "No. Durante il test l'Avatar mostra, chiede e misura soltanto."
+    }
+  ],
+  "footer": {
+    "contact": "Contatto",
+    "privacy": "Privacy",
+    "imprint": "Note legali (in arrivo)"
+  }
+}

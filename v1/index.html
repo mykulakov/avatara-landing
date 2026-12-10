@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Avatara – jemand vor Ort in Kärnten">
+  <title>Avatara</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Unbounded:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../shared/style.css">
+  <script defer src="../shared/app.js"></script>
+</head>
+<body data-version="1" data-default-lang="de" data-mascot="false">
+  <header class="wrap site-header">
+    <a class="wordmark" href="./" aria-label="Avatara"><img src="../shared/img/logo.svg" alt="Avatara"></a>
+    <label class="small-note" for="language-switcher">Language / Sprache</label>
+    <select class="lang-select" id="language-switcher" aria-label="Choose language">
+      <option value="de">Deutsch</option><option value="en">English</option><option value="it">Italiano</option><option value="sl">Slovenščina</option><option value="uk">Українська</option><option value="ru">Русский</option>
+    </select>
+  </header>
+  <main id="page-content">
+    <div class="wrap">
+      <section class="hero">
+        <div>
+          <span class="eyebrow" id="hero-badge">Early access</span>
+          <h1 id="hero-headline">Dein Mensch vor Ort in Kärnten.</h1>
+          <p class="lead" id="hero-subline">Jemand fährt hin und zeigt dir live, was du aus der Ferne wissen möchtest.</p>
+          <a class="button" id="hero-cta" href="#request-form">Anfrage stellen</a>
+        </div>
+        <!-- Replace with a real, compressed photo: shared/img/hero-v1.jpg; JPEG, 1600×1200 px recommended. -->
+        <div class="hero-media"><img id="hero-image" src="../shared/img/hero-v1.jpg" alt="Person mit Smartphone vor Ort"></div>
+      </section>
+      <section class="section" id="how-it-works">
+        <h2 id="steps-heading">So funktioniert es</h2>
+        <div class="steps" id="steps-list"></div>
+      </section>
+      <section class="section" id="examples">
+        <h2 id="examples-heading">Beispiele</h2>
+        <div class="examples" id="examples-list"></div>
+      </section>
+      <section class="section" id="price">
+        <div class="price-panel">
+          <div><h2 id="price-heading">Preis</h2><p id="price-label">Preisorientierung</p><p id="price-note"></p></div>
+          <div class="price-value" id="price-value">ab 25 €</div>
+        </div>
+      </section>
+      <section class="section" id="rules">
+        <h2 id="rules-heading">Klar und fair</h2>
+        <div class="rules-grid"><div class="panel"><ul class="rule-list" id="rules-items"></ul></div><div class="panel"><h3 id="rules-note-title">Ein Mensch vor Ort</h3><p class="section-intro" id="rules-note">Der Avatar ist eine Person, kein Werkzeug. Jede Anfrage wird individuell geprüft; eine Ablehnung ist jederzeit möglich.</p></div></div>
+      </section>
+      <section class="section" id="request-form">
+        <div class="form-box"><h2 id="form-heading">Was möchtest du vor Ort erledigen lassen?</h2><div id="form-content"><p class="small-note">Formular wird geladen …</p></div></div>
+      </section>
+      <section class="section" id="faq">
+        <h2 id="faq-heading">Häufige Fragen</h2>
+        <div class="faq-grid" id="faq-items"></div>
+      </section>
+    </div>
+  </main>
+  <footer class="wrap site-footer">
+    <div><span id="footer-contact-label">Kontakt</span>: <span id="footer-contact">Noch nicht eingerichtet</span></div>
+    <nav aria-label="Footer"><a id="footer-privacy" href="../privacy/">Datenschutz</a><span id="footer-imprint">Impressum (folgt)</span></nav>
+  </footer>
+</body>
+</html>

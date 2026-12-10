@@ -1,0 +1,81 @@
+{
+  "meta": {
+    "title": "Avatara – Someone on the ground in Carinthia",
+    "description": "Ask someone in another Carinthian town to show, check or measure something live."
+  },
+  "hero": {
+    "badge": "Early access",
+    "headline": "Your person on the ground in Carinthia.",
+    "subline": "Someone goes there and shows you live what you need to know from a distance.",
+    "cta": "Make a request"
+  },
+  "steps": [
+    {
+      "title": "You describe it",
+      "text": "Tell us what you want someone to see, ask or measure on site."
+    },
+    {
+      "title": "We find someone",
+      "text": "An Avatar nearby takes the request based on location, language and availability."
+    },
+    {
+      "title": "You guide them live",
+      "text": "During a video session, you direct the camera. You receive answers and footage."
+    }
+  ],
+  "examples": [
+    {
+      "title": "View an apartment",
+      "text": "See rooms, the view or specific details before making the trip."
+    },
+    {
+      "title": "Second-hand item",
+      "text": "Check its condition, signs of use and important details live."
+    },
+    {
+      "title": "Shop or product",
+      "text": "Ask someone to show you something or ask a question in person."
+    },
+    {
+      "title": "Unfamiliar place",
+      "text": "Get a sense of a place you cannot visit yourself right now."
+    }
+  ],
+  "price": {
+    "label": "Indicative price",
+    "value": "from €25",
+    "note": "A non-binding guide for the test, not a fixed offer. No payment on this website."
+  },
+  "rules": {
+    "title": "Clear and fair",
+    "items": [
+      "The Avatar shows, asks and measures — they do not buy, collect, hand over, ship or sign anything.",
+      "Filming only with the owner's consent; no hidden recording or identifiable uninvolved bystanders.",
+      "An Avatar can decline any request without penalty.",
+      "Avatara can replace a trip, but it is not a certified inspection or professional assessment."
+    ]
+  },
+  "form": {
+    "title": "What would you like someone to do on site?",
+    "note": "Describe your request. This form is a non-binding expression of interest."
+  },
+  "faq": [
+    {
+      "q": "Is Avatara available already?",
+      "a": "We are currently testing demand in Carinthia. Your request helps us understand what people need."
+    },
+    {
+      "q": "Do I have to pay in advance?",
+      "a": "No. There are no payments through this website during the test."
+    },
+    {
+      "q": "Can the Avatar buy or collect something for me?",
+      "a": "No. During the test, the Avatar only shows, asks and measures."
+    }
+  ],
+  "footer": {
+    "contact": "Contact",
+    "privacy": "Privacy",
+    "imprint": "Legal notice (coming later)"
+  }
+}
